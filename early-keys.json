@@ -35,6 +35,18 @@
       "check": "aeeda44148af3447",
       "wf": "f-r_TIxqIcq2vZqOWP6sOzMxuZe0qZZjUxImYKCUIkJccWv7VfzYYDybyzagiEOyS3oBz8KrCaHsOKIJ",
       "wm": "ceAATw-Ybp6z3qgefoG-xB6tZzDS-A8FO-YRD3-BKEu6B0um5Z6fXRz9vu9OeBaRmoaR1VEyi8hvCQso"
+    },
+    "early-45": {
+      "version": 45,
+      "title": "",
+      "date": "2026-12-12T14:43:16.643Z",
+      "freeAt": "2027-02-26",
+      "month": "2026-12",
+      "opened": false,
+      "mid": "73797b",
+      "check": "1bd51ba49b797e6f",
+      "wf": "NG5uSyrKkR1ipaSjQ6I1zz31oIzJaHBrnwtX1DCW-MS2W9SkXAOjfC2VYTZdGxwYNXdrDiRKmrwKiLyI",
+      "wm": "DiDEnXfxpZiT8AVUIVRO1buiYJCqCAhkcmaP7ZT1DFU4A00LxDw--xkmKuTgNu9AEpI95dRSL3pLIZoX"
     }
   },
   "master": {
