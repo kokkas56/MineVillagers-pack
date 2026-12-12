@@ -27,14 +27,14 @@
     "early-44": {
       "version": 44,
       "title": "Багфиксы, новый физический ветер, дварфы",
-      "date": "2026-11-12T00:01:43.511Z",
-      "freeAt": "2027-01-26",
-      "month": "2026-11",
-      "opened": true,
+      "date": "2026-12-12T14:43:21.646Z",
+      "freeAt": null,
+      "month": "2026-12",
+      "opened": false,
       "mid": "73797b",
-      "check": "aeeda44148af3447",
-      "wf": "f-r_TIxqIcq2vZqOWP6sOzMxuZe0qZZjUxImYKCUIkJccWv7VfzYYDybyzagiEOyS3oBz8KrCaHsOKIJ",
-      "wm": "ceAATw-Ybp6z3qgefoG-xB6tZzDS-A8FO-YRD3-BKEu6B0um5Z6fXRz9vu9OeBaRmoaR1VEyi8hvCQso"
+      "check": "d7f5c63fd117591c",
+      "wf": "5W6lGxe5Ce40TBc1Ilzm6H6CcGaCv5gBnlGw6KhN2rcltLNyGY72t2yH-Nb_n8wktTpi4sroEvV8PQgR",
+      "wm": "FLPpojWOg026PSQsrURW27efXt5naTSpnYetIkNhJKsBJt5lin0E0RHmXlGf64W3KPvD2U_5uvnxP5Bc"
     },
     "early-45": {
       "version": 45,
